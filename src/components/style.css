@@ -1,0 +1,50 @@
+/* .header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background-color: #ffffff;
+}
+
+.header-logo img {
+  height: 80px;
+  width: auto;
+}
+
+.header-menu ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+ font-family: Oswal, sans-serif;
+  font-style: light;
+}
+.header-menu ul :hover{
+    color: #C29F7B;
+   
+}
+
+.header-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.header-button button {
+  padding: 10px 20px;
+  font-family: Oswal, sans-serif;
+  font-style: normal;
+  font-size: 18px;
+  border: none;
+  background-color: #C29F7B;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.header-button button:hover {
+  opacity: 0.9;
+  background-color: transparent;
+  border: 1px solid #C29F7B;
+  color: #000;
+} */
