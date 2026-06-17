@@ -1,30 +1,31 @@
 import React from 'react';
+import bgImg from '../assets/images/FH.webp';
 function Content(){
   return (
 
     //section banner
     <>
     <section
-             class="w-full min-h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center bg-black/90"
+             className="w-full min-h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center bg-black/90"
               style={{
-                backgroundImage: "url('../src/assets/images/FH.webp')",
+                backgroundImage: `url(${bgImg})`,
              }}
             >
-            <div class="max-w-[1400px] mx-auto px-6">
-                <div class="max-w-4xl">
+            <div className="max-w-[1400px] mx-auto px-6">
+                <div className="max-w-4xl">
                 
-                <h1 class="text-[70px] leading-[1.1] font-[Oswal, sans-serif]  text-white mb-6 text-center">
+                <h1 className="text-[70px] leading-[1.1] font-[Oswal, sans-serif]  text-white mb-6 text-center">
                     AFFORDABLE LUXURY AT NEW HEIGHTS
                 </h1>
 
-                <p class="text-[18px]  text-white mb-8 text-center ">
+                <p className="text-[18px]  text-white mb-8 text-center ">
                     Experience refined urban living with premium amenities including a
                     Gymnasium, Kids' Playarea, Café, Prayer Hall, Multipurpose Hall,
                     Theater, Grocery Store, Roof Garden, Dedicated Parking, Dedicated
                     Elevators, and 24/7 CCTV Surveillance.
                 </p>
 
-                <button class="block mx-auto w-[150px] h-[50px] font-bold  bg-[#C29F7B] text-white p-[10px] text-white  font-[Oswal, sans-serif] text-[18px] hover:bg-[transparent] border-2 border-[#C29F7B] text-black ">
+                <button className="block mx-auto w-[150px] h-[50px] font-bold  bg-[#C29F7B] text-white p-[10px] text-white  font-[Oswal, sans-serif] text-[18px] hover:bg-[transparent] border-2 border-[#C29F7B] text-black ">
                     Discover More
                 </button>
 
@@ -33,26 +34,26 @@ function Content(){
 </section>
 
 
-<section class="py-20">
-  <div class="max-w-[1400px] mx-auto px-6">
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<section className="py-20">
+  <div className="max-w-[1400px] mx-auto px-6">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
       
       {/* Left Image */}
       <div>
-       <img class="h-120 " src="../src/assets/images/FH.webp" alt="Logo" />
+       <img className="h-120 " src={bgImg} alt="Logo" />
       </div>
 
       {/* Right Content */}
       <div>
-        <span class="text-[#C29F7B] text-lg font-medium uppercase tracking-wider">
+        <span className="text-[#C29F7B] text-lg font-medium uppercase tracking-wider">
           About Us
         </span>
 
-        <h2 class="text-[60px] font-[Oswal, sans-serif] font-normal leading-tight font-bold text-[#5b705c] mt-4 mb-6 ">
+        <h2 className="text-[60px] font-[Oswal, sans-serif] font-normal leading-tight font-bold text-[#5b705c] mt-4 mb-6 ">
           FAISAL HEIGHTS ISLAMABAD OVERVIEW
         </h2>
 
-        <p class="text-gray-600 text-lg leading-8">
+        <p className="text-gray-600 text-lg leading-8">
           Faisal Heights Islamabad offers a perfect blend of luxury,
           convenience, and modern living. Designed with premium amenities
           and contemporary architecture, the project provides residents
@@ -61,7 +62,7 @@ function Content(){
           surveillance, every detail has been carefully planned to enhance
           the living experience.
         </p>
-            <button class=" mt-4 mb-6 w-[150px] h-[50px] font-bold  bg-[#C29F7B] text-white p-[10px] text-white  font-[Oswal, sans-serif] text-[18px] hover:bg-[transparent] border-2 border-[#C29F7B] text-black ">
+            <button className=" mt-4 mb-6 w-[150px] h-[50px] font-bold  bg-[#C29F7B] text-white p-[10px] text-white  font-[Oswal, sans-serif] text-[18px] hover:bg-[transparent] border-2 border-[#C29F7B] text-black ">
             About Us
           </button>
       </div>
@@ -72,52 +73,52 @@ function Content(){
 
 
 
-<section class="w-full bg-[#5b705c] py-24">
-  <div class="max-w-[1400px] mx-auto px-4">
+<section className="w-full bg-[#5b705c] py-24">
+  <div className="max-w-[1400px] mx-auto px-4">
     
     {/* Heading */}
-    <h2 class="text-white text-center leading-tight mb-16 font-[Oswal, sans-serif] text-[50px]">
+    <h2 className="text-white text-center leading-tight mb-16 font-[Oswal, sans-serif] text-[50px]">
       CHOOSE THE BEST REAL WORLD AMENITIES
     </h2>
 
     {/* Amenities Container */}
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
       
       {/* Item 1 */}
-      <div class=" rounded-lg p-10 text-center">
-        <div class="text-6xl mb-6">
+      <div className=" rounded-lg p-10 text-center">
+        <div className="text-6xl mb-6">
           🏢
         </div>
-        <h3 class="text-[48px] font-bold text-[#5b705c] text-white">
+        <h3 className="text-[48px] font-bold text-[#5b705c] text-white">
           25+
         </h3>
-        <p class="mt-2 text-gray-600 text-white">
+        <p className="mt-2 text-gray-600 text-white">
           Modern Facilities
         </p>
       </div>
 
       {/* Item 2 */}
-      <div class=" rounded-lg p-10 text-center">
-        <div class="text-6xl mb-6">
+      <div className=" rounded-lg p-10 text-center">
+        <div className="text-6xl mb-6">
           🌳
         </div>
-        <h3 class="text-[48px] font-bold text-[#5b705c] text-white">
+        <h3 className="text-[48px] font-bold text-[#5b705c] text-white">
           15+
         </h3>
-        <p class="mt-2 text-gray-600 text-white">
+        <p className="mt-2 text-gray-600 text-white">
           Green Parks
         </p>
       </div>
 
       {/* Item 3 */}
-      <div class=" rounded-lg p-10 text-center">
-        <div class="text-6xl mb-6">
+      <div className=" rounded-lg p-10 text-center">
+        <div className="text-6xl mb-6">
           🛡️
         </div>
-        <h3 class="text-[48px] font-bold text-[#5b705c] text-white">
+        <h3 className="text-[48px] font-bold text-[#5b705c] text-white">
           24/7
         </h3>
-        <p class="mt-2 text-gray-600 text-white">
+        <p className="mt-2 text-gray-600 text-white">
           Security Service
         </p>
       </div>
